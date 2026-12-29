@@ -1,0 +1,62 @@
+name: Pemasang Windows
+on:
+  push:
+    branches: [main]
+    paths: ['laptop/**', '.github/workflows/pemasang.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bangun:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults: { run: { working-directory: laptop } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: sudo apt-get update -q && sudo apt-get install -yq nsis
+      - run: npm ci
+      - run: npx electron-builder --win dir --x64
+      - run: makensis -V2 -INPUTCHARSET UTF8 pemasang.nsi
+      - run: sha256sum dist/*.exe
+      - uses: actions/upload-artifact@v4
+        with: { name: Arunika-Pemasang, path: laptop/dist/Arunika-Pemasang-*.exe, if-no-files-found: error, compression-level: 0, retention-days: 90 }
+  uji:
+    needs: bangun
+    runs-on: windows-latest
+    timeout-minutes: 15
+    defaults: { run: { shell: pwsh } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { name: Arunika-Pemasang, path: unduh }
+      - name: Pasang
+        run: |
+          $e = Get-ChildItem unduh/*.exe
+          $p = Start-Process $e.FullName -ArgumentList '/S' -Wait -PassThru
+          if ($p.ExitCode) { throw "kode $($p.ExitCode)" }
+          $app = "$env:LOCALAPPDATA\Programs\Arunika\Arunika.exe"
+          foreach ($f in $app, "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Arunika.lnk", "$([Environment]::GetFolderPath('Desktop'))\Arunika.lnk") { if (!(Test-Path $f)) { throw "tidak ada: $f" }; "ada: $f" }
+          Get-ItemProperty HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\Arunika | Format-List DisplayName, DisplayVersion, EstimatedSize
+      - name: Jalankan
+        run: |
+          mkdir uji | Out-Null; Copy-Item laptop/uji.js uji/; cd uji
+          npm init -y | Out-Null; npm i --no-audit --no-fund playwright-core@1
+          node uji.js "$env:LOCALAPPDATA\Programs\Arunika\Arunika.exe" | Tee-Object hasil.txt
+          if (!(Select-String -Path hasil.txt -Pattern '^gagal 0$')) { throw 'uji gagal' }
+      - name: Pasang ulang lalu hapus
+        run: |
+          Start-Process (Get-ChildItem unduh/*.exe).FullName -ArgumentList '/S' -Wait
+          $d = "$env:LOCALAPPDATA\Programs\Arunika"
+          if (!(Test-Path "$d\Arunika.exe")) { throw 'pasang ulang gagal' }
+          Start-Process "$d\Hapus Arunika.exe" -ArgumentList '/S' -Wait
+          for ($i = 0; $i -lt 30 -and (Test-Path "$d\Arunika.exe"); $i++) { Start-Sleep 1 }
+          if (Test-Path "$d\Arunika.exe") { throw 'belum terhapus' }
+          if (Test-Path HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\Arunika) { throw 'registri tersisa' }
+          'terhapus bersih'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: gambar-uji, path: uji/s.png, if-no-files-found: ignore, retention-days: 7 }
