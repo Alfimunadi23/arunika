@@ -1,6 +1,7 @@
 ; Pemasang Arunika untuk Windows 10/11 64-bit. Terpasang untuk pengguna ini saja, tanpa hak administrator.
 Unicode true
 SetCompressor /SOLID lzma
+SetCompressorDictSize 64
 !include MUI2.nsh
 !include x64.nsh
 !include WinVer.nsh
@@ -65,7 +66,7 @@ Section "Arunika (wajib)" SUtama
   !insertmacro TUTUP
   !insertmacro HAPUSBERKAS
   SetOutPath "$INSTDIR"
-  File /r "dist/win-unpacked/*.*"
+  File /r /x dxcompiler.dll /x dxil.dll "dist/win-unpacked/*.*"
   WriteUninstaller "$INSTDIR\Hapus Arunika.exe"
   CreateShortCut "$SMPROGRAMS\Arunika.lnk" "$INSTDIR\Arunika.exe" "" "$INSTDIR\Arunika.exe" 0
   WinShell::SetLnkAUMI "$SMPROGRAMS\Arunika.lnk" "${AUMID}"
