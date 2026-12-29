@@ -1,23 +1,19 @@
+<img src="laptop/app/web/ikon/192.png" width="96" alt="Lambang Arunika">
+
 # Arunika
 
-Perencana hari berbahasa Indonesia: tugas, kalender, jadwal, timer fokus, kebiasaan, target, ceklis salat, dan jurnal. Aplikasi Windows-nya jalan tanpa internet.
+Perencana hari berbahasa Indonesia untuk Windows: tugas, kalender, jadwal, timer fokus, kebiasaan, target, ceklis salat, dan jurnal. Gratis dan jalan tanpa internet.
 
-## Memasang di Windows 10/11 (64-bit)
+## [Unduh Arunika untuk Windows](https://github.com/Alfimunadi23/arunika/releases/latest/download/Arunika-Pemasang-1.0.0.exe)
 
-1. Buka tab **Actions**, pilih proses **Pemasang Windows** terbaru yang bertanda centang hijau.
-2. Di bagian **Artifacts**, unduh **Arunika-Pemasang**, lalu ekstrak berkas zip-nya.
-3. Buka `Arunika-Pemasang-1.0.0.exe`. Aplikasi ini belum ditandatangani secara digital, jadi Windows bisa menampilkan peringatan. Tekan **More info**, lalu **Run anyway**.
-4. Ikuti langkah pemasangan. Hak administrator tidak diperlukan.
+Untuk Windows 10/11 64-bit, sekitar 108 MB.
 
-Artifact disimpan 90 hari. Untuk membuatnya lagi: **Actions**, **Pemasang Windows**, **Run workflow**.
+## Cara memasang
 
-Tanpa memasang apa pun: unduh `Arunika-Laptop.html`, lalu buka di browser.
+1. Buka berkas `Arunika-Pemasang-1.0.0.exe` yang sudah diunduh.
+2. Aplikasi ini belum ditandatangani secara digital, jadi Windows bisa menampilkan peringatan "Windows protected your PC". Tekan **More info**, lalu **Run anyway**.
+3. Ikuti langkah pemasangan. Hak administrator tidak diperlukan.
 
-## Data
+## Data Anda
 
-Data hanya disimpan di laptop. Buat cadangan lewat **Setelan**.
-
-## Isi
-
-- `situs/`: versi web
-- `laptop/`: aplikasi Windows (Electron) dan skrip pemasang NSIS
+Tugas, catatan, dan jurnal hanya disimpan di laptop Anda dan tidak dikirim ke mana pun. Buat cadangan lewat **Setelan**.
