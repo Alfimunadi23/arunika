@@ -4,9 +4,9 @@
 
 Perencana hari berbahasa Indonesia untuk Windows: tugas, kalender, jadwal, timer fokus, kebiasaan, target, ceklis salat, dan jurnal. Gratis dan jalan tanpa internet.
 
-## [Unduh Arunika untuk Windows](https://github.com/Alfimunadi23/arunika/releases/latest/download/Arunika-Pemasang-1.0.0.exe)
+## [Unduh Arunika untuk Windows](https://github.com/Alfimunadi23/arunika/raw/main/Arunika-Pemasang-1.0.0.exe)
 
-Untuk Windows 10/11 64-bit, sekitar 108 MB.
+Untuk Windows 10/11 64-bit, sekitar 98 MB.
 
 ## Cara memasang
 
