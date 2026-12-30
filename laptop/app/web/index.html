@@ -262,7 +262,7 @@ label{font-size:14px;font-weight:600}label:has(>[hidden]){display:none}.lb{displ
 <div class="pan"><h2>Libur dan jadwal salat</h2><ul><li>Libur nasional dan cuti bersama 2026 dan 2027 mengikuti SKB 3 Menteri. Tahun lain hanya memuat libur bertanggal tetap.</li><li>Jadwal salat dihitung dari posisi matahari untuk 36 kota dan bisa berbeda 1 sampai 2 menit dari jadwal resmi Kemenag.</li><li>Arunika bukan layanan pemerintah dan tidak terhubung dengan Kemenag.</li></ul></div>
 <div class="pan"><h2>Catatan pemakaian</h2><ul><li>Alarm dan pengingat berbunyi selama aplikasi terbuka, termasuk saat jendelanya diperkecil. Kalau jendela ditutup, aplikasinya berhenti.</li><li>Aplikasi ini jalan tanpa internet. Data tidak otomatis sama dengan versi web. Untuk memindahkannya, pakai Salin cadangan dan Pulihkan di Setelan.</li><li>Di Fokus, tombol Spasi memulai atau menjeda timer, F membuka layar penuh, dan M membuat hening.</li></ul></div></div></section>
 </main>
-<footer class="kaki"><span>Arunika 1.2</span><span><a href="#tentang">Tentang</a><a href="#tentang">Privasi</a></span></footer>
+<footer class="kaki"><span>Arunika 1.2.1</span><span><a href="#tentang">Tentang</a><a href="#tentang">Privasi</a></span></footer>
 
 <style>
 dialog{border:0;border-radius:18px;background:var(--pan);color:var(--ink);padding:22px;width:min(520px,calc(100vw - 24px));max-height:88vh;overflow:auto}dialog::backdrop{background:#14100ab0}dialog form{display:grid;gap:12px}dialog hr{border:0;border-top:1px solid var(--line);width:100%;margin:4px 0}
@@ -328,7 +328,7 @@ const KOTA={'Banda Aceh':[5.55,95.32,7],Medan:[3.59,98.67,7],Padang:[-.95,100.35
 const ZN={7:'WIB',8:'WITA',9:'WIT'};
 
 /* ---------- penyimpanan ---------- */
-const LS={get(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const LS={get(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}}};
 const D=new Map();let col=null,siap=false,kirim=false,awan='';const kotor=new Set();
 const isTgl=s=>/^\d{4}-\d\d-\d\d$/.test(s),isJam=s=>/^\d\d:\d\d$/.test(s);
 const isPer=(s,p)=>typeof p=='string'&&{h:/^\d{4}-\d\d-\d\d$/,m:/^W\d{4}-\d\d-\d\d$/,b:/^\d{4}-\d\d$/,t:/^\d{4}$/}[s]?.test(p);
@@ -349,7 +349,7 @@ function rapi(r){ // buang data yang bentuknya salah
 function gabung(r){r=rapi(r);if(!r)return false;const l=D.get(r.id);
   if(l&&r.k=='f'&&l.k=='f'&&!r.x&&!l.x){const m=new Map();for(const s of[...l.s,...r.s]){const o=m.get(s.at);m.set(s.at,o?.x?o:s)}const n=[...m.values()].sort((a,b)=>a.at-b.at);if(JSON.stringify(n)==JSON.stringify(l.s))return false;D.set(r.id,{...r,s:n,u:Math.max(l.u,r.u)+(n.length>r.s.length?1:0)});return true}
   if(l&&l.u>=r.u)return false;D.set(r.id,r);return true}
-const simpanLokal=()=>LS.set('petak.data',[...D.values()]);
+let pnh=0;const simpanLokal=()=>{if(LS.set('petak.data',[...D.values()]))pnh=0;else if(!pnh){pnh=1;setTimeout(()=>{pnh=0;toast('Penyimpanan penuh, perubahan terakhir belum tersimpan. Hapus catatan lama atau salin cadangan di Setelan.')},60)}};
 function put(r){r=rapi({...r,u:Math.max(Date.now(),(D.get(r.id)?.u||0)+1)});if(!r)return;D.set(r.id,r);kotor.add(r.id);simpanLokal();kuras()}
 const del=r=>put({id:r.id,k:r.k,x:1});
 const semua=k=>[...D.values()].filter(r=>r.k==k&&!r.x);
