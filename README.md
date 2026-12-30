@@ -1,36 +1,31 @@
-<p align="center">
-  <img src="gambar/lambang.png" width="88" alt="Arunika">
-</p>
-<h1 align="center">Arunika</h1>
-<p align="center">Aplikasi pengelola tugas, kalender, dan waktu fokus untuk Windows</p>
-<p align="center"><a href="https://github.com/Alfimunadi23/arunika/raw/main/Arunika-Pemasang.exe"><b>Unduh untuk Windows (98 MB)</b></a></p>
+<img src="gambar/lambang.png" width="72" alt="Lambang Arunika">
 
-![Beranda Arunika](gambar/beranda.png)
+# Arunika
 
-Arunika artinya cahaya matahari pagi. Pemandangan sawah di halaman depannya berubah mengikuti waktu, dari subuh sampai malam.
+Aplikasi Windows untuk mencatat tugas, melihat kalender, dan mengatur waktu belajar. Gratis dan tidak perlu internet.
 
-## Isi aplikasi
+**[Download Arunika](https://github.com/Alfimunadi23/arunika/raw/main/Arunika-Pemasang.exe)** (98 MB, untuk Windows 10 dan 11 64-bit)
 
-- tugas harian, mingguan, bulanan, dan tahunan
-- kalender dengan hari libur nasional; tugas dan acara dapat digeser ke tanggal lain
-- timer fokus dengan suara burung, hujan, atau laut
-- jadwal mingguan, kebiasaan, target, jurnal, dan catatan
-- jadwal salat untuk 36 kota
-- pencarian cepat dengan Ctrl+K
-- enam tema, masing-masing dalam versi terang dan gelap
+![Halaman depan](gambar/beranda.png)
 
-| Kalender | Fokus | Tema |
-|---|---|---|
-| ![Kalender](gambar/kalender.png) | ![Fokus](gambar/fokus.png) | ![Pilihan tema](gambar/tema.png) |
+Begitu dibuka, yang tampil adalah jam, jadwal salat, dan tugas hari ini. Tugas bisa dibuat per hari, minggu, bulan, atau tahun. Kalau rencananya berubah, geser tugasnya ke tanggal lain di kalender. Libur nasional 2026 dan 2027 sudah ada di dalamnya.
 
-## Memasang
+![Kalender](gambar/kalender.png)
 
-Arunika berjalan di Windows 10 dan 11 (64-bit). Unduh berkasnya, buka, lalu ikuti langkah pemasangan.
+Untuk belajar, ada timer 25 menit, 50 menit, atau diatur sendiri. Bisa sambil memutar suara hujan, burung, atau laut.
 
-Jika Windows menampilkan "Windows protected your PC", klik **More info**, lalu **Run anyway**. Pesan itu muncul karena aplikasi ini belum memiliki sertifikat penerbit.
+![Timer fokus](gambar/fokus.png)
 
-Pengguna versi lama cukup menutup aplikasi, lalu memasang versi baru. Tugas dan catatan tetap tersimpan.
+Selain itu ada jadwal mingguan, catatan, jurnal, target, dan kebiasaan harian. Warna aplikasinya bisa diganti di Setelan.
 
-## Penyimpanan data
+### Cara pasang
 
-Seluruh data disimpan di laptop pengguna. Aplikasi tidak memerlukan akun atau internet. Sebelum berganti laptop, salin cadangan data lewat Setelan.
+1. Download file di atas, lalu buka.
+2. Kalau muncul "Windows protected your PC", klik **More info**, lalu **Run anyway**. Ini karena aplikasinya belum punya sertifikat.
+3. Ikuti langkahnya sampai selesai.
+
+Kalau sudah punya versi lama, tutup dulu aplikasinya, lalu pasang yang baru. Datanya tidak hilang.
+
+### Data
+
+Data tersimpan di laptop masing-masing, tidak dikirim ke internet. Kalau mau pindah laptop, salin dulu cadangannya lewat Setelan.
