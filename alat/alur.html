@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cara pakai Arunika</title>
+<link rel="icon" href="gambar/lambang.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#2b2a1e;color:#fbf4e6;font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+main{max-width:1080px;margin:auto;padding:28px 20px 48px}h1{font-size:26px;margin:0 0 4px}p{margin:0;color:#d9d2bb}
+svg{display:block;width:100%;height:auto;margin:20px 0}svg text{text-anchor:middle;fill:#fbf4e6;pointer-events:none}.j{font-size:17px;font-weight:600}.hp .j{font-size:15px}.k{font-size:13px;fill:#cfc8b0!important}
+.g{fill:none;stroke:#77745a;stroke-width:2}.b{fill:#3d3b28;stroke:#8d8a6c;stroke-width:1.5}.n{cursor:pointer;outline:none}.n:hover .b{fill:#4b4933}.n:focus-visible .b{stroke-width:4}.n[aria-pressed=true] .b{fill:#575438;stroke-width:3}
+form,.at{display:flex;flex-wrap:wrap;gap:10px;align-items:center}form{margin-bottom:14px}
+input[type=text],select,button,.un{font:inherit;color:inherit;background:#3d3b28;border:1px solid #8d8a6c;border-radius:8px;padding:9px 14px;min-height:44px}input[type=text]{flex:1 1 200px;min-width:0}::placeholder{color:#bdb69d}
+button{cursor:pointer}button:hover{background:#4b4933}.un,button.u{background:#e2b071;border-color:#e2b071;color:#2b2a1e;font-weight:600;text-decoration:none}.un:hover,button.u:hover{background:#edc28b}
+:focus-visible{outline:3px solid #fbf4e6;outline-offset:2px}input[type=range]{accent-color:#e2b071;width:140px;height:44px}label{display:flex;gap:10px;align-items:center}
+#ket{display:grid;grid-template-columns:1fr 1.3fr;gap:24px;align-items:start;margin:28px 0;padding-top:24px;border-top:1px solid #55523c}#ket h2{font-size:20px;margin:0 0 6px}#ket img{width:100%;border-radius:8px;display:block}
+@media(max-width:700px){#ket{grid-template-columns:1fr}}
+</style></head><body><main>
+<h1>Cara pakai Arunika</h1><p>Setiap titik adalah satu tugas. Klik kotaknya untuk melihat penjelasan, atau tulis tugas sendiri.</p>
+<svg id="s" role="group" aria-label="Alur tugas di Arunika"></svg>
+<form id="f"><input type="text" id="t" maxlength="40" placeholder="Contoh: kerjakan laporan" aria-label="Tugas"><select id="w" aria-label="Waktu"></select><button class="u">Tambah</button></form>
+<div class="at"><button id="jd" type="button">Jeda</button><label>Kecepatan <input type="range" id="kc" min="0.4" max="2.5" step="0.1" value="1"></label><span id="info" role="status"></span></div>
+<section id="ket" aria-live="polite"><div><h2></h2><p></p></div><img alt=""></section>
+<a class="un" style="display:inline-block" href="https://github.com/Alfimunadi23/arunika/raw/main/Arunika-Pemasang.exe">Download Arunika untuk Windows</a>
+</main><script>
+/*DATA*/
+const KET={tulis:['Tulis tugas','Ketik tugasnya di halaman depan, lalu tekan Enter.','beranda'],app:['Arunika','Tugas bisa dibuat per hari, minggu, bulan, atau tahun. Kalau rencana berubah, geser ke tanggal lain di kalender.','kalender'],
+p0:['Harian','Untuk hal yang selesai hari itu juga. Tugas hari ini langsung terlihat saat aplikasi dibuka.','beranda'],p1:['Mingguan','Untuk pekerjaan yang butuh beberapa hari, misalnya belajar sebelum ujian.','kalender'],p2:['Bulanan','Untuk hal yang cukup diurus sebulan sekali, misalnya bayar kos.','kalender'],p3:['Tahunan','Untuk rencana panjang yang ingin selesai sebelum tahun berganti.','kalender'],
+timer:['Timer fokus','Pilih 25 menit, 50 menit, atau atur sendiri. Bisa sambil memutar suara hujan, burung, atau laut.','fokus'],selesai:['Selesai','Centang tugasnya kalau sudah beres.','beranda']};
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',S=$('s'),hp=matchMedia('(max-width:640px)');
+const E=(t,a,p,x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;p.append(e);return e};
+let lay,jalur,gT,sub,titik=[],pilih='tulis',jeda=matchMedia('(prefers-reduced-motion:reduce)').matches,kec=1,nanti=0,ke=0,jml=[0,0,0,0],beres=0,lalu=0;
+function gambar(){const t=TATA[+hp.matches];S.textContent='';S.setAttribute('class',hp.matches?'hp':'');S.setAttribute('viewBox',`0 0 ${t.L} ${t.T}`);
+ jalur=t.J.map(d=>{const p=E('path',{class:'g',d},S);return{p,n:p.getTotalLength()}});gT=E('g',{},S);sub={};
+ for(const k in t.K){const[x,y,w,h]=t.K[k],g=E('g',{class:'n',tabindex:0,role:'button','aria-pressed':k==pilih,'data-k':k,'aria-label':JUDUL[k][0]},S);
+  const r=E('rect',{class:'b',x:x-w/2,y:y-h/2,width:w,height:h,rx:9},g);if(k[0]=='p')r.style.stroke=PER[k[1]][2];
+  E('text',{class:'j',x,y:y-4},g,JUDUL[k][0]);sub[k]=E('text',{class:'k',x,y:y+16},g,JUDUL[k][1])}
+ // panjang jalur sampai tiap kotak periode, untuk menghitung
+ t.J.forEach((_,i)=>{const[x,y]=t.K['p'+i],j=jalur[i];let b=1e9;for(let s=0;s<=j.n;s+=2){const q=j.p.getPointAtLength(s),d=Math.hypot(q.x-x,q.y-y);if(d<b){b=d;j.tengah=s}}});
+ titik.forEach(o=>o.e=buat(o.i));angka();posisi()}
+const buat=i=>{const g=E('g',{fill:PER[i][2]},gT);E('circle',{r:13,opacity:.22},g);E('circle',{r:6.5},g);return g};
+function angka(){jml.forEach((n,i)=>sub['p'+i].textContent=n+' tugas');sub.selesai.textContent=beres+' tugas'}
+const pot=s=>s.length>19?s.slice(0,18)+'…':s;
+function tambah(i,s,milik){titik.push({i,s,milik,f:0,e:buat(i)});sub.tulis.textContent=pot(s);sub.tulis.style.setProperty('fill',PER[i][2],'important')}
+function posisi(){for(const o of titik){const j=jalur[o.i],q=j.p.getPointAtLength(o.f*j.n);o.e.setAttribute('transform',`translate(${q.x} ${q.y})`)}}
+function maju(dt){nanti-=dt;if(nanti<=0){nanti=2.4;const i=ke++%4;tambah(i,PER[i][1])}
+ let u=0;for(const o of titik){const j=jalur[o.i];o.f+=dt/8;if(!o.h&&o.f*j.n>=j.tengah){o.h=1;jml[o.i]++;u=1}if(o.f>=1){o.f=1;o.m=1;jml[o.i]--;beres++;u=1;o.e.remove();if(o.milik)$('info').textContent='"'+o.s+'" selesai.'}}
+ titik=titik.filter(o=>!o.m);if(u)angka();posisi()}
+function putar(w){const dt=Math.min(.05,(w-lalu)/1000);lalu=w;if(!jeda)maju(dt*kec);requestAnimationFrame(putar)}
+function buka(k){pilih=k;S.querySelectorAll('.n').forEach(n=>n.setAttribute('aria-pressed',n.dataset.k==k));const[a,b,c]=KET[k],q=$('ket');q.querySelector('h2').textContent=a;q.querySelector('p').textContent=b;const m=q.querySelector('img');m.src='gambar/'+c+'.png';m.alt='Tampilan '+a;if(k[0]=='p')$('w').value=k[1]}
+const tb=()=>$('jd').textContent=jeda?'Jalankan':'Jeda';
+S.onclick=e=>{const n=e.target.closest('.n');if(n)buka(n.dataset.k)};S.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){const n=e.target.closest('.n');if(n){e.preventDefault();buka(n.dataset.k)}}};
+$('jd').onclick=()=>{jeda=!jeda;tb()};$('kc').oninput=e=>kec=+e.target.value;PER.forEach((p,i)=>$('w').add(new Option(p[0],i)));
+$('f').onsubmit=e=>{e.preventDefault();const s=$('t').value.trim();if(!s){$('t').focus();return}const i=+$('w').value;tambah(i,s,1);nanti=2.4;$('info').textContent='"'+s+'" masuk ke '+PER[i][0].toLowerCase()+'.';$('t').value='';if(jeda){jeda=false;tb()}};
+hp.onchange=gambar;gambar();buka(pilih);tb();requestAnimationFrame(w=>{lalu=w;putar(w)});
+</script></body></html>

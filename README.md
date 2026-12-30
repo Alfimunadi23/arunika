@@ -6,6 +6,11 @@ Aplikasi Windows untuk mencatat tugas, melihat kalender, dan mengatur waktu bela
 
 **[Download Arunika](https://github.com/Alfimunadi23/arunika/raw/main/Arunika-Pemasang.exe)** (98 MB, untuk Windows 10 dan 11 64-bit)
 
+<picture>
+  <source media="(max-width: 640px)" srcset="gambar/alur-hp.svg">
+  <img src="gambar/alur.svg" width="100%" alt="Tugas ditulis, dibagi menjadi harian, mingguan, bulanan, atau tahunan, dikerjakan, lalu selesai">
+</picture>
+
 ![Halaman depan](gambar/beranda.png)
 
 Begitu dibuka, yang tampil adalah jam, jadwal salat, dan tugas hari ini. Tugas bisa dibuat per hari, minggu, bulan, atau tahun. Kalau rencananya berubah, geser tugasnya ke tanggal lain di kalender. Libur nasional 2026 dan 2027 sudah ada di dalamnya.

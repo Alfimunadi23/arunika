@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 364" role="img" aria-label="Tugas ditulis, dibagi menjadi harian, mingguan, bulanan, atau tahunan, dikerjakan dengan timer, lalu selesai">
+<style>text{font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;text-anchor:middle;fill:#fbf4e6}.j{font-size:17px;font-weight:600}.k{font-size:13px;fill:#cfc8b0}.g{fill:none;stroke:#77745a;stroke-width:2}.b{fill:#3d3b28;stroke:#8d8a6c;stroke-width:1.5}@media(prefers-reduced-motion:reduce){.t{display:none}}</style>
+<rect width="960" height="364" rx="14" fill="#2b2a1e"/>
+<path class="g" d="M100 182H398V50H606V182H882"/>
+<path class="g" d="M100 182H398V138H606V182H882"/>
+<path class="g" d="M100 182H398V226H606V182H882"/>
+<path class="g" d="M100 182H398V314H606V182H882"/>
+<g class="t" fill="#e2b071"><circle r="13" opacity=".22"/><circle r="6.5"/><animateMotion dur="16s" begin="-15.99s" repeatCount="indefinite" path="M100 182H398V50H606V182H882" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;.03;.8;1"/></g>
+<g class="t" fill="#b9c48e"><circle r="13" opacity=".22"/><circle r="6.5"/><animateMotion dur="16s" begin="-11.99s" repeatCount="indefinite" path="M100 182H398V138H606V182H882" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;.03;.8;1"/></g>
+<g class="t" fill="#d3a3b2"><circle r="13" opacity=".22"/><circle r="6.5"/><animateMotion dur="16s" begin="-7.99s" repeatCount="indefinite" path="M100 182H398V226H606V182H882" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;.03;.8;1"/></g>
+<g class="t" fill="#93bfc0"><circle r="13" opacity=".22"/><circle r="6.5"/><animateMotion dur="16s" begin="-3.99s" repeatCount="indefinite" path="M100 182H398V314H606V182H882" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;.03;.8;1"/></g>
+<rect class="b" x="20" y="148" width="160" height="68" rx="9"/>
+<text class="j" x="100" y="178">Tulis tugas</text>
+<text class="k" x="100" y="199" style="fill:#e2b071" opacity="1">Cuci baju<animate attributeName="opacity" dur="16s" begin="-15.99s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.02;.22;.25;1"/></text>
+<text class="k" x="100" y="199" style="fill:#b9c48e" opacity="0">Belajar statistik<animate attributeName="opacity" dur="16s" begin="-11.99s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.02;.22;.25;1"/></text>
+<text class="k" x="100" y="199" style="fill:#d3a3b2" opacity="0">Bayar kos<animate attributeName="opacity" dur="16s" begin="-7.99s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.02;.22;.25;1"/></text>
+<text class="k" x="100" y="199" style="fill:#93bfc0" opacity="0">Baca 12 buku<animate attributeName="opacity" dur="16s" begin="-3.99s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.02;.22;.25;1"/></text>
+<rect class="b" x="232" y="148" width="128" height="68" rx="9"/>
+<text class="j" x="296" y="178">Arunika</text>
+<text class="k" x="296" y="199">pilih waktunya</text>
+<rect class="b" x="639" y="148" width="146" height="68" rx="9"/>
+<text class="j" x="712" y="178">Timer fokus</text>
+<text class="k" x="712" y="199">kalau perlu</text>
+<rect class="b" x="822" y="148" width="120" height="68" rx="9"/>
+<text class="j" x="882" y="178">Selesai</text>
+<text class="k" x="882" y="199">dicentang</text>
+<rect class="b" x="436" y="24" width="136" height="52" rx="9" style="stroke:#e2b071"/>
+<text class="j" x="504" y="55.5">Harian</text>
+<rect class="b" x="436" y="112" width="136" height="52" rx="9" style="stroke:#b9c48e"/>
+<text class="j" x="504" y="143.5">Mingguan</text>
+<rect class="b" x="436" y="200" width="136" height="52" rx="9" style="stroke:#d3a3b2"/>
+<text class="j" x="504" y="231.5">Bulanan</text>
+<rect class="b" x="436" y="288" width="136" height="52" rx="9" style="stroke:#93bfc0"/>
+<text class="j" x="504" y="319.5">Tahunan</text>
+</svg>
