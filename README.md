@@ -1,19 +1,35 @@
-<img src="laptop/app/web/ikon/192.png" width="96" alt="Lambang Arunika">
+<p align="center">
+  <img src="gambar/lambang.png" width="88" alt="Arunika">
+</p>
+<h1 align="center">Arunika</h1>
+<p align="center">Aplikasi catatan tugas, kalender, dan timer belajar untuk Windows.</p>
+<p align="center"><a href="https://github.com/Alfimunadi23/arunika/raw/main/Arunika-Pemasang.exe"><b>Unduh untuk Windows (98 MB)</b></a></p>
 
-# Arunika
+![Beranda Arunika](gambar/beranda.png)
 
-Perencana hari berbahasa Indonesia untuk Windows: tugas, kalender, jadwal, timer fokus, kebiasaan, target, ceklis salat, dan jurnal. Gratis dan jalan tanpa internet.
+Arunika artinya cahaya matahari pagi. Gambar sawah di halaman depannya ikut berubah dari subuh sampai malam.
 
-## [Unduh Arunika untuk Windows](https://github.com/Alfimunadi23/arunika/raw/main/Arunika-Pemasang-1.0.0.exe)
+Isinya:
 
-Untuk Windows 10/11 64-bit, sekitar 98 MB.
+- tugas harian, mingguan, bulanan, dan tahunan
+- kalender dengan libur nasional dan pasaran Jawa
+- timer fokus, bisa sambil dengar suara burung, hujan, atau laut
+- jadwal mingguan, kebiasaan, target, jurnal, dan catatan
+- jadwal salat untuk 36 kota
+- enam tema, masing-masing ada versi terang dan gelap
 
-## Cara memasang
+| Kalender | Fokus | Tema |
+|---|---|---|
+| ![Kalender](gambar/kalender.png) | ![Fokus](gambar/fokus.png) | ![Pilihan tema](gambar/tema.png) |
 
-1. Buka berkas `Arunika-Pemasang-1.0.0.exe` yang sudah diunduh.
-2. Aplikasi ini belum ditandatangani secara digital, jadi Windows bisa menampilkan peringatan "Windows protected your PC". Tekan **More info**, lalu **Run anyway**.
-3. Ikuti langkah pemasangan. Hak administrator tidak diperlukan.
+## Memasang
 
-## Data Anda
+Perlu Windows 10 atau 11 (64-bit). Unduh, buka berkasnya, lalu klik sampai selesai.
 
-Tugas, catatan, dan jurnal hanya disimpan di laptop Anda dan tidak dikirim ke mana pun. Buat cadangan lewat **Setelan**.
+Kalau Windows menampilkan "Windows protected your PC", klik **More info**, lalu **Run anyway**. Pesan itu muncul karena aplikasinya belum punya sertifikat penerbit.
+
+Sudah memasang versi lama? Langsung timpa saja. Tugas dan catatan tidak akan hilang.
+
+## Soal data
+
+Semua yang ditulis tersimpan di laptop sendiri. Tidak perlu akun dan tidak perlu internet. Sebelum ganti laptop, salin cadangannya lewat Setelan.
