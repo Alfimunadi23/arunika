@@ -17,6 +17,10 @@ Aplikasi Windows untuk mencatat tugas, melihat kalender, dan mengatur waktu bela
 
 Begitu dibuka, yang tampil adalah jam, jadwal salat, dan tugas hari ini. Tugas bisa dibuat per hari, minggu, bulan, atau tahun. Kalau rencananya berubah, geser tugasnya ke tanggal lain di kalender. Libur nasional 2026 dan 2027 sudah ada di dalamnya.
 
+Gambar di halaman depan bisa diganti. Ada sawah, pantai, danau, Bromo, kota, dan langit, atau pakai foto sendiri.
+
+![Pilihan gambar](gambar/pilihan.png)
+
 ![Kalender](gambar/kalender.png)
 
 Untuk belajar, ada timer 25 menit, 50 menit, atau diatur sendiri. Bisa sambil memutar suara hujan, burung, atau laut.

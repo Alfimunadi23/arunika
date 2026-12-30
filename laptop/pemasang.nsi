@@ -8,7 +8,7 @@ SetCompressorDictSize 64
 !include LogicLib.nsh
 !addplugindir /x86-unicode "build/plugin"
 !define NAMA "Arunika"
-!define VERSI "1.2.1"
+!define VERSI "1.3.0"
 !define AUMID "id.arunika.laptop"
 !define KUNCI "Software\Microsoft\Windows\CurrentVersion\Uninstall\Arunika"
 Name "${NAMA}"
