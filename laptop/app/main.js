@@ -38,6 +38,7 @@ function buka() {
   win = new BrowserWindow({ width: 1280, height: 820, minWidth: 380, minHeight: 480, show: false, backgroundColor: '#eee8db', autoHideMenuBar: true, title: 'Arunika', icon: path.join(WEB, 'ikon', '512.png'),
     webPreferences: { contextIsolation: true, sandbox: true, nodeIntegration: false, spellcheck: false, autoplayPolicy: 'no-user-gesture-required', backgroundThrottling: false } }); // timer tetap tepat saat jendela diperkecil
   win.once('ready-to-show', () => { win.maximize(); win.show(); }); // langsung memenuhi layar, berapa pun ukurannya
+  win.on('close', () => session.defaultSession.flushStorageData()); // perubahan terakhir ditulis dulu sebelum aplikasi tutup
   win.on('closed', () => { win = null; });
   win.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
   win.webContents.on('will-navigate', (e, u) => { if (!u.startsWith(ASAL + '/')) e.preventDefault(); });

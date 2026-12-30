@@ -2,21 +2,22 @@
   <img src="gambar/lambang.png" width="88" alt="Arunika">
 </p>
 <h1 align="center">Arunika</h1>
-<p align="center">Aplikasi catatan tugas, kalender, dan timer belajar untuk Windows.</p>
+<p align="center">Aplikasi pengelola tugas, kalender, dan waktu fokus untuk Windows</p>
 <p align="center"><a href="https://github.com/Alfimunadi23/arunika/raw/main/Arunika-Pemasang.exe"><b>Unduh untuk Windows (98 MB)</b></a></p>
 
 ![Beranda Arunika](gambar/beranda.png)
 
-Arunika artinya cahaya matahari pagi. Gambar sawah di halaman depannya ikut berubah dari subuh sampai malam.
+Arunika artinya cahaya matahari pagi. Pemandangan sawah di halaman depannya berubah mengikuti waktu, dari subuh sampai malam.
 
-Isinya:
+## Isi aplikasi
 
 - tugas harian, mingguan, bulanan, dan tahunan
-- kalender dengan libur nasional dan pasaran Jawa
-- timer fokus, bisa sambil dengar suara burung, hujan, atau laut
+- kalender dengan hari libur nasional; tugas dan acara dapat digeser ke tanggal lain
+- timer fokus dengan suara burung, hujan, atau laut
 - jadwal mingguan, kebiasaan, target, jurnal, dan catatan
 - jadwal salat untuk 36 kota
-- enam tema, masing-masing ada versi terang dan gelap
+- pencarian cepat dengan Ctrl+K
+- enam tema, masing-masing dalam versi terang dan gelap
 
 | Kalender | Fokus | Tema |
 |---|---|---|
@@ -24,12 +25,12 @@ Isinya:
 
 ## Memasang
 
-Perlu Windows 10 atau 11 (64-bit). Unduh, buka berkasnya, lalu klik sampai selesai.
+Arunika berjalan di Windows 10 dan 11 (64-bit). Unduh berkasnya, buka, lalu ikuti langkah pemasangan.
 
-Kalau Windows menampilkan "Windows protected your PC", klik **More info**, lalu **Run anyway**. Pesan itu muncul karena aplikasinya belum punya sertifikat penerbit.
+Jika Windows menampilkan "Windows protected your PC", klik **More info**, lalu **Run anyway**. Pesan itu muncul karena aplikasi ini belum memiliki sertifikat penerbit.
 
-Sudah memasang versi lama? Langsung timpa saja. Tugas dan catatan tidak akan hilang.
+Pengguna versi lama cukup menutup aplikasi, lalu memasang versi baru. Tugas dan catatan tetap tersimpan.
 
-## Soal data
+## Penyimpanan data
 
-Semua yang ditulis tersimpan di laptop sendiri. Tidak perlu akun dan tidak perlu internet. Sebelum ganti laptop, salin cadangannya lewat Setelan.
+Seluruh data disimpan di laptop pengguna. Aplikasi tidak memerlukan akun atau internet. Sebelum berganti laptop, salin cadangan data lewat Setelan.
